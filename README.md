@@ -24,6 +24,7 @@ Quiz interactif en JavaScript vanilla permettant de tester ses connaissances de 
    ```
 2. Ouvrez le fichier `quiz-Islam.html` dans votre navigateur.
 3. Répondez aux questions et découvrez votre score.
+4. Live Demo : https://contact94ouattara-png.github.io/quiz_islam/
 
 ## Concepts mis en pratique
 
